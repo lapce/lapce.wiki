@@ -1,1 +1,1 @@
-Welcome to the crane wiki!
+Welcome to the Lapce wiki!
